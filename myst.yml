@@ -1,0 +1,101 @@
+# Jupyter Book 2 / MyST configuration file.
+# This single file controls BOTH the project settings and the table of contents
+# (in Jupyter Book v1 these were split across _config.yml and _toc.yml).
+# Reference: https://mystmd.org/guide/frontmatter
+version: 1
+
+project:
+  title: "MLE5217 — Foundations of Machine Learning for Materials Science"
+  downloads: []
+  
+  toc:
+    - file: week00_introduction.md
+    - title: "Week 0 — Introduction to Python"
+      children:
+        - file: week00-1_lecture.ipynb
+        - file: week00-2_python.ipynb
+        - file: week00-3_packages.ipynb
+        - file: week00-4_errors.ipynb
+    # - title: "Week 1 — Introduction to Machine Learning"
+    #   children:
+    #     - file: week01-1_lecture.ipynb
+    #     - file: week01-2_linear_algebra.ipynb   
+    #     - file: week01-3_warmup_python.ipynb
+    #       title: Warm-up Python
+    #     - file: week01-4_Solutions.ipynb
+    #       title: Solutions to Problems
+    # - title: "Week 2 — Describing Data"
+    #   children:
+    #     - file: week02-1_preview.md
+    #     - file: week02-2_lecture.ipynb
+    #     - file: week02-3_worked_examples.md
+    #     - file: week02-4_worked_examples.md
+    #     - file: week02-5_sampling_techniques.md
+    # - title: "Week 3 — Linear Regression"
+    #   children:
+    #     - file: week03-1_preview.md
+    #     - file: week03-2_regression.ipynb
+    #     - file: week03-3_Regression_Supplementary.ipynb
+    #       hidden: true
+    #     - file: week03-4_regression_ML.ipynb
+    #     - file: week03-5_polynomial_regression.ipynb
+    #     - file: week03-6_regression_variants.ipynb
+    #     - file: week03-7_homework_brief.md
+    #     - file: week03-8_HW_Solutions.ipynb
+    # - title: "Week 4 — Data Cleaning & Clustering"
+    #   children:
+    #     - file: week04-1_preview.md
+    #     - file: week04-2_data_cleaning.ipynb
+    #     - file: week04-3_Cleaning.ipynb
+    #     - file: week04-4_kmeans_clustering.ipynb
+    #     - file: week04-5_HW_Atomic_radii.ipynb
+    # - title: "Week 5 — Featurization"
+    #   children:
+    #     - file: week05-1_preview.md
+    #     - file: week05-2_featurization_concepts.ipynb
+    #     - file: week05-3_inclass_problem.ipynb
+    #     - file: week05-4_One_hot.ipynb
+    # - title: "Week 6 — Bias Vs Variance, and Cross-validation"
+    #   children:
+    #     - file: week06-1_preview.md
+    #     - file: week06-2_bias_variance_tradeoff.ipynb
+    #     - file: week06-3_bias_variance_code.ipynb
+    #     - file: week06-4_cross_validation.ipynb
+    #     - file: week06-5_XV_problem.ipynb
+    #     - file: week06-6_logistic_regression_intro.ipynb
+    #       hidden: true
+    # - title: "Week 7 — Ridge & Lasso Regression"
+    #   children:
+    #     - file: week07-1_preview.md
+    #     - file: week07-2_ridge_lasso_elasticnet.ipynb
+    #     - file: week07-3_RidgeLassoElasticNet_smalln.ipynb
+    # - title: "Week 8 — Gaussian Processes"
+    #   children:
+    #     - file: week08-1_preview.md
+    #     - file: week08-2_materials_AI.md
+    #     - file: week08-3_gaussian_process_regression.ipynb
+    #     - file: week08-4_bayesian_optimization.ipynb
+    #     - file: week08-5_in_class_problem.ipynb
+    # - title: "Week 9 — Support Vector Machines"
+    #   children:
+    #     - file: week09-1_preview.md
+    #     - file: week09-2_svm.ipynb
+    #     - file: week09-3_in_class_problem.ipynb
+    #     - file: week09-4_algorithmic_bias.ipynb
+    # - title: "Week 10 — Decision Trees & Random Forests"
+    #   children:
+    #     - file: week10-1_preview.md
+    #     - file: week10-2_decision_trees.ipynb
+    #     - file: week10-3_random_forests.ipynb
+    #     - file: week10-4_In_class_problem.ipynb
+    # - title: "Week 11 - Neural Networks"
+    #   children:
+    #     - file: week11-1_neural_networks.ipynb
+    #     - file: week11-2_deep_learning_taster.ipynb
+    #     - file: week11-3_learning_to_adapt.ipynb
+        
+site:
+  template: book-theme
+   
+  #   logo: logo.png
+  #   favicon: favicon.ico
